@@ -1,0 +1,7 @@
+// Placeholder for tts-model.wasm
+// This is a mock file for development purposes
+// In a real implementation, this would be the actual tts-model.wasm file
+// Size: 25MB
+// Generated: 2025-08-02T16:57:44.782Z
+
+export default null;

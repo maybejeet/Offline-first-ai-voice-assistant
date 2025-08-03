@@ -1,0 +1,7 @@
+// Placeholder for whisper-base.bin
+// This is a mock file for development purposes
+// In a real implementation, this would be the actual whisper-base.bin file
+// Size: 142MB
+// Generated: 2025-08-02T16:57:44.782Z
+
+export default null;
